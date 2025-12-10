@@ -5,4 +5,5 @@ docker/pihole/pihole
 docker/pihole/.env
 docker/homeassistant/config
 docker/n8n/
+docker/distrojeff-site
 configs/cloudflared/config.yml
