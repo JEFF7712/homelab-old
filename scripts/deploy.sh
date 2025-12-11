@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_DIR="$HOME/homelab"
+REPO_DIR="/root/homelab"
 
 echo "[deploy] Changing to repo directory..."
 cd "$REPO_DIR"
